@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEMPERATURE</title>
+    <link rel="stylesheet" href=".//fontawesome-free-7.0.1-web/css/all.min.css">
+</head>
+<style>
+* {
+      font-weight: bold;
+    }
+    body {
+      background-color: #e6e6e6;
+      padding: 16px;
+    }
+    h1 {
+      text-align: center;
+    }
+    h1 .fa-chevron-left {
+      position: absolute;
+      left: 16px;
+      color: black;
+    }
+    .fa-refresh{position: absolute;
+      right: 16px;top:47px;
+      color: black;transform:scale(0.7)}
+    main {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: repeat(2, 1fr);
+      column-gap: 20px;
+      row-gap: 0px;
+      grid-template-areas:
+        "topleft   topright"
+        "toplef   toprigh";
+      margin-top: 80px;
+    }
+    #fromLabel {
+      grid-area: topleft;
+    }
+
+    #toLabel {
+      grid-area: topright;
+    }
+
+    #input {
+      grid-area: toplef;
+    }
+
+    #result {
+      grid-area: toprigh;
+    }
+
+    select {
+      height: 50px;
+      padding: 5px;
+      border: 2px solid grey;
+      width: 100%;
+      height: 70px;
+      font-size: 1.5rem;
+      margin-top: 20px;
+    }
+
+    input {
+      font-size: 20px;
+      width: 100%;
+      border: none;
+      border-radius: 10px;
+      height: 50px;
+      padding-left: 5px;
+      height: 70px;
+      margin-top: 20px;
+    }
+
+   main ~ button {
+      background-color: black;
+      width: 100%;
+      color: white;
+      margin-top: 10vh;
+      border: none;
+      padding: 30px;
+      border-radius: 30px;
+      font-size: 1.8rem;
+    }
+    #showresult {
+      box-sizing: border-box;
+      background-color: white;
+      width: 100%;
+      height: 72px;
+      border-radius: 10px;
+      margin-top: 20px;
+      padding-top: 20px;
+      padding-left: 10px;
+      font-size:2rem
+    }
+</style>
+<body>
+  <h1><a href="unit-converter.html"><i class="fas fa-chevron-left"></i></a>Area
+    <i class="fas fa-refresh"  onclick="
+       reload()
+    " style="height:25px"></i></h1>
+   
+    <main>
+      <div id="fromLabel">
+        <label for="from">FROM:</label><br />
+        <select id="from">
+          <option value="" disabled selected>Choose</option>
+          <option value="hec">Hectare</option>
+          <option value="acre">Acre</option>
+
+         
+        </select>
+      </div>
+
+      <div id="toLabel">
+        <label for="To">To:</label><br />
+        <select id="To">
+          <option value="" disabled selected>Choose</option>
+         <option value="hec">Hectare</option>
+          <option value="acre">Acre</option>
+
+        </select>
+      </div>
+      <div id="input">
+        <label for="fro">Input:</label><br />
+        <input type="number" id="js-input" placeholder="Enter Value" />
+      </div>
+      <div id="result">
+        <label for="showresult">Result:</label><br />
+        <p id="showresult"></p>
+      </div>
+    </main>
+ <button
+      onclick="
+       
+        calculate();
+      "
+    >
+      Calculate
+    </button>
+
+    <script>
+
+     
+        let from = document.querySelector("#from");
+      let to = document.querySelector("#To");
+      let userInput = document.querySelector("#js-input");
+      let result = document.querySelector("#showresult");
+      
+      function calculate(){
+        if(from.value ==="acre" && to.value ==="hec"){
+            result.innerHTML=userInput.value*0.4
+        }
+        else if(from.value ==="hec" && to.value ==="acre"){
+            result.innerHTML = userInput/0.4
+        }
+        else{ result.innerHTML = userInput}
+      }
+      
+      function reload(){
+    result.innerHTML=""
+    userInput.value=""
+   }
+
+    </script>
+</body>
+</html>
+  
