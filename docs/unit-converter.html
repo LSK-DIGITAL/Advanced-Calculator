@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UNIT CONVERTER</title>
+    <link
+      rel="stylesheet"
+      href=".//fontawesome-free-7.0.1-web/css/all.min.css"
+    />
+  </head>
+
+  <style>
+    body {
+      margin: 20px 16px 40px 16px;
+      background-color: #e6e6e6;
+    }
+
+    h1 {
+      text-align: center;
+    }
+    h1 i {
+      position: absolute;
+      left: 0px;
+      color: black;
+    }
+    .fa-chevron-left:link,
+    .fa-chevron-left:visited,
+    .fa-chevron-left:hover,
+    .fa-chevron-right:active {
+      color: black;
+    }
+    main {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      background-color: #e6e6e6;
+      margin-top: 60px;
+      gap: 35px;
+    }
+    section {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    #search {
+      height: 80px;
+      border: 2px solid black;
+      border-radius: 40px;
+      font-size: 30px;
+      outline: none;
+      padding-left: 20px;
+    }
+    #search::placeholder {
+      text-align: center;
+    }
+    #submit {
+      display: none;
+      padding: 20px;
+      font-size: 25px;
+      border-radius: 40px;
+      border: none;
+      outline: none;
+      background-color: rgb(0, 0, 0);
+      color: rgb(255, 255, 255);
+      text-align: center;
+    }
+
+    section:hover #submit {
+      display: block;
+    }
+    .js-invalidInput {
+      display: none;
+    }
+    .js-showInvalid {
+      display: block;
+      color: red;
+      text-align: center;
+    }
+    #search:hover .js-invalidInput {
+      display: none;
+    }
+    button {
+      width: 100%;
+      display: flex;
+      flex-direction: row;
+      height: 80px;
+      background-color: #ffffffff;
+      border: none;
+      outline: none;
+      font-size: 35px;
+      text-align: left;
+      padding: 20px 16px 20px 16px;
+      justify-content: space-between;
+      border-radius: 20px;
+    }
+    @media (min-width: 820px) {
+      body {
+        padding-left: 50px;
+        padding-right: 50px;
+      }
+      button {
+        height: 100px;
+        padding: 30px;
+      }
+    }
+    a {
+      text-decoration: none;
+    }
+    @media(min-width:1200px){
+      body{padding:0px 130px 0px 130px}
+    }
+  </style>
+  <body>
+    <h1>
+      <a href="scientific-calculator.html"
+        ><i class="fas fa-chevron-left"></i></a
+      >UNIT CONVERTER
+    </h1>
+    <main>
+      <section>
+        <input
+          list="autocomplt"
+          type="text"
+          id="search"
+          class="js-search"
+          placeholder="Search unit"
+        />
+        <p class="js-invalidInput">
+          <i class="fas fa-circle-exclamation"></i>Invalid Input !!!
+        </p>
+        <button id="submit" onclick="unitNav()" ;>Search</button>
+      </section>
+      <datalist id="autocomplt">
+        <option>Length</option>
+        <option>Currency</option>
+        <option>Temperature</option>
+        <option>Frequency</option>
+        <option>Volume</option>
+        <option>Angle</option>
+        <option>Area</option>
+        <option>Mass</option>
+        <option>Energy</option>
+        <option>Pressure</option>
+        <option>Time</option>
+        <option>Data</option>
+      </datalist>
+
+      <a href="lengthconverter.html"
+        ><button>Length<i class="fas fa-chevron-right"></i></button>
+      </a>
+      <a href="currency-converter.html"
+        ><button>Currency<i class="fas fa-chevron-right"></i></button
+      ></a>
+      <a href="temperature.html">
+        <button>Temperature<i class="fas fa-chevron-right"></i></button
+      ></a>
+      <a href="Frequency.html"
+        ><button>Frequency<i class="fas fa-chevron-right"></i></button
+      ></a>
+      <a href="Volume.html"
+        ><button>Volume<i class="fas fa-chevron-right"></i></button
+      ></a>
+      <a href="angle.html"
+        ><button>Angle<i class="fas fa-chevron-right"></i></button
+      ></a>
+      <a href="Area-converter.html">
+        <button>Area<i class="fas fa-chevron-right"></i></button
+      ></a>
+      <a href="mass.html"
+        ><button>Mass<i class="fas fa-chevron-right"></i></button
+      ></a>
+      <a href="html/Energy.html"
+        ><button>Energy<i class="fas fa-chevron-right"></i></button
+      ></a>
+      <a href="html/pressure.html">
+        <button>Pressure<i class="fas fa-chevron-right"></i></button
+      ></a>
+      <a href="time.html"
+        ><button>Time<i class="fas fa-chevron-right"></i></button
+      ></a>
+      <a href="data.html">
+        <button>Data<i class="fas fa-chevron-right"></i></button
+      ></a>
+    </main>
+
+    <script>
+      let getInput = document.querySelector(".js-search");
+
+      function unitNav() {
+        if (getInput.value.toUpperCase() === "LENGTH") {
+          window.location.href = "lengthconverter.html";
+        } else if (getInput.value.toUpperCase() === "CURRENCY") {
+          window.location.href = "currency-converter.html";
+        } else if (getInput.value.toUpperCase() === "TEMPERATURE") {
+          window.location.href = "temperature.html";
+        } else if (getInput.value.toUpperCase() === "FREQUENCY") {
+          window.location.href = "Frequency.html";
+        } else if (getInput.value.toUpperCase() === "VOLUME") {
+          window.location.href = "Volume.html";
+        } else if (getInput.value.toUpperCase() === "ANGLE") {
+          window.location.href = "angle.html";
+        } else if (getInput.value.toUpperCase() === "AREA") {
+          window.location.href = "Area-converter.html";
+        } else if (getInput.value.toUpperCase() === "MASS") {
+          window.location.href = "mass.html";
+        } else if (getInput.value.toUpperCase() === "ENERGY") {
+          window.location.href = "Energy.html";
+        } else if (getInput.value.toUpperCase() === "PRESSURE") {
+          window.location.href = "pressure.html";
+        } else if (getInput.value.toUpperCase() === "TIME") {
+          window.location.href = "time.html";
+        } else if (getInput.value.toUpperCase() === "DATA") {
+          window.location.href = "data.html";
+        } else {
+          document
+            .querySelector(".js-invalidInput")
+            .classList.add("js-showInvalid");
+          function closepopup() {
+            document
+              .querySelector(".js-invalidInput")
+              .classList.remove("js-showInvalid");
+          }
+          setTimeout(closepopup, 2000);
+        }
+      }
+    </script>
+  </body>
+</html>
