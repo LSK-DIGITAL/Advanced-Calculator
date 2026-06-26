@@ -32,7 +32,11 @@ function returnBackToCalculation() {
 function getData() {
     if(history.length === 0){
        document.querySelector(".js-history").innerHTML =
-      '<P class="EmptyHistory">Nothing To Show Yet</p>'}
+      `<P class="EmptyHistory">
+      
+      <i class="fas fa-book-open"></i>
+      <br>
+      Nothing To Show Yet</p>`}
  
    else{ document.querySelector(".js-history").innerHTML =
     localStorage.getItem("save");}

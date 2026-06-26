@@ -1,0 +1,137 @@
+body {
+  background-color: #e6e6e6;
+  padding: 16px;
+}
+#historyParagraph {
+  position: relative;
+  background-color: rgb(255, 255, 255);
+  height: 120px;
+  border-radius: 15px;
+  color: rgb(77, 77, 77);
+  font-size: 2rem;
+  box-shadow: 3px 5px 5px rgb(167, 161, 161);
+  margin: 0px;
+  box-sizing: border-box;
+  padding: 10px 5px 10px 40px;
+}
+.list {
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+}
+h1 {
+  text-align: center;
+}
+h1 .fa-chevron-left {
+  position: absolute;
+  left: 16px;
+  color: black;
+}
+.fa-trash {
+  position: absolute;
+  right: 16px;
+  top: 47px;
+  color: black;
+  transform: scale(0.7);
+}
+.fa-times {
+  position: absolute;
+  right: 25px;
+  box-sizing: content-box;
+  font-size: 0.7rem;
+  background-color: rgb(224, 224, 224);
+  color: rgb(21, 2, 2);
+  border-radius: 30px;
+  padding: 7px;
+  margin-top: -5px;
+  margin-right: -20px;
+}
+.remove {
+  display: none;
+}
+
+#name {
+  color: rgb(77, 77, 77);
+}
+#Result {
+  color: black;
+  font-size: 2.4rem;
+  position: relative;
+  top: 15px;
+}
+#list-click {
+  display: inline-block;
+  width: 300px;
+}
+.bg {
+  display: none;
+}
+.popUp {
+  height: 240px;
+  background-color: rgb(255, 255, 255);
+  position: absolute;
+  width: 90%;
+  max-width: 920px;
+  border: 1px solid black;
+  text-align: center;
+  top: 30vh;
+  z-index: 200;
+  font-size: 2rem;
+  display: none;
+  animation: fade-in-out 0.5s normal ease-in-out;
+}
+@keyframes fade-in-out {
+  0% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 0.6;
+  }
+  70% {
+    opacity: 0.8;
+  }
+  90% {
+    opacity: 1;
+  }
+}
+h3 {
+  margin: 0px;
+}
+button {
+  padding: 10px;
+  width: 50%;
+  height: 25%;
+  font-weight: bold;
+  font-size: 1.2rem;
+  border: none;
+}
+.eraseBtn {
+  background-color: green;
+  color: white;
+}
+.cancelBtn {
+  background-color: rgb(143, 19, 3);
+  color: white;
+}
+.showpopUp {
+  display: block;
+  opacity: 1;
+}
+.fa-book-open {
+  transform: scale(5);
+  height: 30px;
+  color: rgba(33, 33, 33, 0.297);
+}
+.EmptyHistory {
+  font-weight: bold;
+  text-align: center;
+  background-color: rgba(142, 141, 141, 0.162);
+  padding-top: 80%;
+  padding-bottom: 80%;
+}
+@media (min-width: 1200px) {
+  body {
+    padding: 0px 130px 0px 130px;
+  }
+}

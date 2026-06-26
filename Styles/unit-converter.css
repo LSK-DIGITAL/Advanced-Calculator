@@ -1,0 +1,102 @@
+
+    body {
+      margin: 20px 16px 40px 16px;
+      background-color: #e6e6e6;
+    }
+
+    h1 {
+      text-align: center;
+    }
+    h1 i {
+      position: absolute;
+      left: 0px;
+      color: black;
+    }
+    .fa-chevron-left:link,
+    .fa-chevron-left:visited,
+    .fa-chevron-left:hover,
+    .fa-chevron-right:active {
+      color: black;
+    }
+    main {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      background-color: #e6e6e6;
+      margin-top: 60px;
+      gap: 35px;
+    }
+    section {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    #search {
+      height: 80px;
+      border: 2px solid black;
+      border-radius: 40px;
+      font-size: 30px;
+      outline: none;
+      padding-left: 20px;
+    }
+    #search::placeholder {
+      text-align: center;
+    }
+    #submit {
+      display: none;
+      padding: 20px;
+      font-size: 25px;
+      border-radius: 40px;
+      border: none;
+      outline: none;
+      background-color: rgb(0, 0, 0);
+      color: rgb(255, 255, 255);
+      text-align: center;
+    }
+
+    section:hover #submit {
+      display: block;
+    }
+    .js-invalidInput {
+      display: none;
+    }
+    .js-showInvalid {
+      display: block;
+      color: red;
+      text-align: center;
+    }
+    #search:hover .js-invalidInput {
+      display: none;
+    }
+    button {
+      width: 100%;
+      display: flex;
+      flex-direction: row;
+      height: 80px;
+      background-color: #ffffffff;
+      border: none;
+      outline: none;
+      font-size: 35px;
+      text-align: left;
+      padding: 20px 16px 20px 16px;
+      justify-content: space-between;
+      border-radius: 20px;
+    }
+    @media (min-width: 820px) {
+      body {
+        padding-left: 50px;
+        padding-right: 50px;
+      }
+      button {
+        height: 100px;
+        padding: 30px;
+      }
+    }
+    a {
+      text-decoration: none;
+    }
+    @media(min-width:1200px){
+      body{padding:0px 130px 0px 130px}
+    }
+  

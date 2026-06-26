@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Standard Calculator</title>
+    <link
+      rel="stylesheet"
+      href="../Pages/fontawesome-free-7.0.1-web/css/all.min.css"
+    />
+    <link rel="stylesheet"
+    href="../Styles/index.css" />
+  </head>
+ 
+  <body>
+    <section>
+    <nav>
+      <i class="fas fa-bars" onclick="shownav()"> </i>
+      <div class="tst">
+        <div class="item">
+          <h1 id="nav-head">QUANTIX</h1>
+          <span>
+            <a href="index.html" onclick="showMark1()">   <p >
+           STANDARD
+              <i class="fas fa-check fa-check-1"></i>
+            </p></a>
+           <a href="../Pages/scientific-calculator.html"> <p onclick="showMark2()">
+              SCIENTIFIC<i class="fas fa-check fa-check-2"></i>
+            </p></a>
+           <a href="../Pages/unit-converter.html"
+                > <p onclick="showMark3()">
+               UNIT<i class="fas fa-check fa-check-3"></i >
+             
+            </p></a>
+          <a href="../Pages/history.html">   <p onclick="showMark4()">
+              HISTORY<i class="fas fa-check fa-check-4"></i>
+            </p></a>
+          </span>
+          <em class="cancel-icon">
+            <i
+              class="far fa-circle-xmark"
+              style="color: rgb(124, 124, 124)"
+              onclick="hidenav()"
+            ><div style="font-size:1rem">cancel</div></i
+          ></em>
+        </div>
+      </div>
+    </nav>
+    
+    <div class="btn-hr-group">
+      <div class="p-hr-group">
+        <p class="js-display"></p>
+        <hr />
+      </div>
+      <main>
+        <button
+          class="ac"
+          onclick="
+            calculate = '';
+        
+            showResult();
+            btnvibrate(50);
+          "
+        >
+          AC
+        </button>
+
+        <button
+          onclick="
+          calculation = calculate + '^2'
+            calculate = Math.sqrt(calculate);
+            if(`${calculate}`.length > 5){
+            calculate = eval(calculate).toPrecision(5);
+            infinityCheck();
+            btnvibrate(50);}
+              else{
+            calculate = eval(calculate)
+            infinityCheck();
+            btnvibrate(50);
+          }
+            errorCheck();
+            
+             history.unshift({name:calculation,Result:calculate })
+                     
+      localStorage.setItem('saveHistory', JSON.stringify(history))"
+          "
+        >
+          <i class="fas fa-square-root-variable"></i>
+        </button>
+        <button
+          onclick="
+            calculate += '/';
+            
+            showResult();
+            btnvibrate(20);
+          "
+        >
+          <i class="fas fa-divide"></i>
+        </button>
+        <button
+          onclick="
+            calculate += '7';
+           
+            showResult();
+            btnvibrate(20);
+
+          "
+        >
+          7
+        </button>
+
+        <button
+          onclick="
+            calculate += '8';
+          
+            showResult();
+            btnvibrate(20);
+          "
+        >
+          8
+        </button>
+
+        <button
+          onclick="
+            calculate += '9';
+           
+            showResult();
+            btnvibrate(20);
+          "
+        >
+          9
+        </button>
+
+        <button
+          onclick="
+            calculate += '*';
+           
+            showResult();
+            btnvibrate(20);
+          "
+        >
+          X
+        </button>
+
+        <button
+          onclick="
+            calculate += '4';
+         
+            showResult();
+            btnvibrate(20);
+          "
+        >
+          4
+        </button>
+
+        <button
+          onclick="
+            calculate += '5';
+          
+            showResult();
+            btnvibrate(20);
+          "
+        >
+          5
+        </button>
+        <button
+          onclick="
+            calculate += '6';
+       
+            showResult();
+            btnvibrate(20);
+          "
+        >
+          6
+        </button>
+        <button
+          onclick="
+            calculate += '-';
+           
+            showResult();
+            btnvibrate(20);
+          "
+        >
+          -
+        </button>
+
+        <button
+          onclick="
+            calculate += '1';
+       
+            showResult();
+            btnvibrate(20);
+          "
+        >
+          1
+        </button>
+        <button
+          onclick="
+            calculate += '2';
+           
+            showResult();
+            btnvibrate(20);
+          "
+        >
+          2
+        </button>
+        <button
+          onclick="
+            calculate += '3';
+            
+            showResult();
+            btnvibrate(20);
+          "
+        >
+          3
+        </button>
+        <button
+          onclick="
+            calculate += '+';
+           
+            showResult();
+            btnvibrate(20);
+          "
+        >
+          +
+        </button>
+
+        <button
+          onclick="
+            calculate += '0';
+            
+            showResult();
+            btnvibrate(20);
+          "
+        >
+          0
+        </button>
+        <button
+          onclick="
+            calculate += '.';
+      
+            showResult();
+            btnvibrate(20);
+          "
+        >
+          .
+        </button>
+        <button
+          onclick="
+            calculate = calculate.slice(0, -1);
+            
+            showResult();
+            btnvibrate(50);
+          "
+        >
+          <i class="fas fa-delete-left"></i>
+        </button>
+        <button
+
+          onclick="
+          let calculation = calculate
+          if(`${calculate}`.length > 5){
+            calculate = eval(calculate).toPrecision(5);
+            infinityCheck();
+            btnvibrate(50);}
+              else{
+            calculate = eval(calculate)
+            infinityCheck();
+            btnvibrate(50);
+          }
+          history.unshift({name:calculation , Result:calculate})
+          localStorage.setItem('saveHistory',JSON.stringify(history))
+         "
+        >
+          =
+        </button>
+      </main>
+    </div></section>
+
+    <script src="../Script/index.js"> </script>
+  </body>
+</html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UNIT CONVERTER</title>
+    <link
+      rel="stylesheet"
+      href=".//fontawesome-free-7.0.1-web/css/all.min.css"
+    />
+    <link 
+      rel="stylesheet"
+      href="../Styles/unit-converter.css" />
+  </head>
+
+  <body>
+    <h1>
+      <a href="scientific-calculator.html"
+        ><i class="fas fa-chevron-left"></i></a
+      >UNIT CONVERTER
+    </h1>
+    <main>
+      <section>
+        <input
+          list="autocomplt"
+          type="text"
+          id="search"
+          class="js-search"
+          placeholder="Search unit"
+        />
+        <p class="js-invalidInput">
+          <i class="fas fa-circle-exclamation"></i>Invalid Input !!!
+        </p>
+        <button id="submit" onclick="unitNav()" ;>Search</button>
+      </section>
+      <datalist id="autocomplt">
+        <option>Length</option>
+        <option>Currency</option>
+        <option>Temperature</option>
+        <option>Frequency</option>
+        <option>Volume</option>
+        <option>Angle</option>
+        <option>Area</option>
+        <option>Mass</option>
+        <option>Energy</option>
+        <option>Pressure</option>
+        <option>Time</option>
+        <option>Data</option>
+      </datalist>
+
+      <a href="lengthconverter.html"
+        ><button>Length<i class="fas fa-chevron-right"></i></button>
+      </a>
+      <a href="currency-converter.html"
+        ><button>Currency<i class="fas fa-chevron-right"></i></button
+      ></a>
+      <a href="temperature.html">
+        <button>Temperature<i class="fas fa-chevron-right"></i></button
+      ></a>
+      <a href="Frequency.html"
+        ><button>Frequency<i class="fas fa-chevron-right"></i></button
+      ></a>
+      <a href="Volume.html"
+        ><button>Volume<i class="fas fa-chevron-right"></i></button
+      ></a>
+      <a href="angle.html"
+        ><button>Angle<i class="fas fa-chevron-right"></i></button
+      ></a>
+      <a href="Area-converter.html">
+        <button>Area<i class="fas fa-chevron-right"></i></button
+      ></a>
+      <a href="mass.html"
+        ><button>Mass<i class="fas fa-chevron-right"></i></button
+      ></a>
+      <a href="html/Energy.html"
+        ><button>Energy<i class="fas fa-chevron-right"></i></button
+      ></a>
+      <a href="html/pressure.html">
+        <button>Pressure<i class="fas fa-chevron-right"></i></button
+      ></a>
+      <a href="time.html"
+        ><button>Time<i class="fas fa-chevron-right"></i></button
+      ></a>
+      <a href="data.html">
+        <button>Data<i class="fas fa-chevron-right"></i></button
+      ></a>
+    </main>
+
+    <script src="../Script/unit-converter.js"></script>
+  </body>
+</html>

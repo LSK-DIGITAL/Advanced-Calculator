@@ -1,9 +1,8 @@
-let calculate = [];
+let calculate = "";
 
 let display = document.querySelector(".js-display");
 
 let history = JSON.parse(localStorage.getItem("saveHistory")) || [];
-
 function showMark1() {
   document.querySelector(".fa-check-1").classList.add("showMark");
 
@@ -51,8 +50,6 @@ function shownav() {
 }
 function showResult() {
   display.innerHTML = calculate;
-
-  display.scrollLeft = display.scrollWidth;
 }
 
 function errorCheck() {
@@ -76,24 +73,3 @@ function btnvibrate(duration) {
     navigator.vibrate(duration);
   }
 }
-
-function lengthCheck() {
-  if (`${calculate}`.length > 5) {
-    calculate = calculate.toPrecision(5);
-    showResult();
-  } else {
-    showResult();
-  }
-}
-
-function factorial(){
-   let num = 1
-      for( i= 1 ; i <= calculate; i++){
-       num*=i
-}console.log(num)
- display.innerHTML = num;
-}
-
-
-
-
